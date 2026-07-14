@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Career opportunities at Toros Engineering — join India's leading warehouse storage solutions manufacturer. Engineering, sales, design and operations roles in Mumbai.">
+  <title>Career – Toros Engineering</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+<div id="topbar-placeholder"></div>
+<div id="navbar-placeholder"></div>
+
+<main id="main">
+
+  <section class="page-hero career-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-now">Career</span>
+      </div>
+      <h1>Work With Us</h1>
+      <p>Join a 30-year-old engineering company that exports to 30+ countries. Build your career at the intersection of manufacturing and global trade.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="career-layout">
+        <!-- Sidebar: Benefits -->
+        <div class="career-sidebar">
+          <span class="eyebrow">Why Toros?</span>
+          <span class="red-line"></span>
+          <h2 style="font-size:1.8rem;margin-bottom:24px;">Why Build Your Career Here?</h2>
+          <div class="benefit-item reveal stagger-1">
+            <div class="b-icon">🌍</div>
+            <div>
+              <h5>Global Exposure</h5>
+              <p>Work on projects exported to USA, UAE, Australia, Canada and 30+ countries.</p>
+            </div>
+          </div>
+          <div class="benefit-item reveal stagger-2">
+            <div class="b-icon">🏭</div>
+            <div>
+              <h5>World-Class Facility</h5>
+              <p>125,000 sq.ft. plant with advanced fabrication and powder coating equipment.</p>
+            </div>
+          </div>
+          <div class="benefit-item reveal stagger-3">
+            <div class="b-icon">📈</div>
+            <div>
+              <h5>Fast Growth</h5>
+              <p>Performance-driven culture — grow as fast as you deliver results.</p>
+            </div>
+          </div>
+          <div class="benefit-item reveal stagger-4">
+            <div class="b-icon">🤝</div>
+            <div>
+              <h5>Strong Team</h5>
+              <p>Work alongside experienced engineers, export specialists, and industry leaders.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main: Job listings -->
+        <div class="career-jobs-col">
+          <div class="sec-head">
+            <span class="eyebrow">Open Positions</span>
+            <span class="red-line"></span>
+            <h2>Current Openings</h2>
+          </div>
+          <div id="jobs-list">
+            <div class="loading-placeholder" style="height:120px;margin-bottom:12px;"></div>
+            <div class="loading-placeholder" style="height:120px;margin-bottom:12px;"></div>
+            <div class="loading-placeholder" style="height:120px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Apply Modal -->
+  <div class="modal-overlay" id="applyModal">
+    <div class="modal">
+      <button class="modal-close" onclick="document.getElementById('applyModal').classList.remove('open')">✕</button>
+      <h3 id="modal-job-title" style="margin-bottom:4px;"></h3>
+      <p style="font-size:0.85rem;color:var(--grey-mid);margin-bottom:24px;">Toros Engineering Pvt. Ltd.</p>
+      <form id="applyForm" novalidate>
+        <input type="hidden" id="app-job-title" name="job_title">
+        <div class="form-group">
+          <label class="form-label" for="app-name">Full Name <span class="req">*</span></label>
+          <input type="text" id="app-name" name="name" class="form-ctrl" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="app-email">Email <span class="req">*</span></label>
+            <input type="email" id="app-email" name="email" class="form-ctrl" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="app-phone">Phone <span class="req">*</span></label>
+            <input type="tel" id="app-phone" name="phone" class="form-ctrl" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="app-exp">Years of Experience</label>
+          <select id="app-exp" name="experience" class="form-ctrl">
+            <option>Fresher (0-1 years)</option>
+            <option>1–3 years</option>
+            <option>3–5 years</option>
+            <option>5–10 years</option>
+            <option>10+ years</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="app-cover">Cover Note</label>
+          <textarea id="app-cover" name="cover_note" class="form-ctrl" rows="4" placeholder="Why are you interested in this role?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-red" style="width:100%;justify-content:center;">Submit Application →</button>
+      </form>
+      <div id="applySuccess" class="form-success">
+        <div class="s-ico">✅</div>
+        <h3>Application Received!</h3>
+        <p>We'll review your application and reach out within 5 business days.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="cta-strip">
+    <div class="container">
+      <h2>Don't See a Fit? Send Us Your CV</h2>
+      <p>We're always looking for talented engineers, designers, and sales professionals.</p>
+      <a href="mailto:hr@torosengineering.com" class="btn btn-white btn-lg">hr@torosengineering.com</a>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-placeholder"></div>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/nav-footer.js"></script>
+<script src="assets/js/data-bundle.js"></script>
+<script src="assets/js/data-loader.js"></script>
+<script src="assets/js/contact-form.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    renderJobsList();
+  });
+  function openApplyModal(title) {
+    document.getElementById('modal-job-title').textContent = title;
+    document.getElementById('app-job-title').value = title;
+    document.getElementById('applyForm').style.display = '';
+    document.getElementById('applySuccess').classList.remove('show');
+    document.getElementById('applyModal').classList.add('open');
+  }
+</script>
+</body>
+</html>

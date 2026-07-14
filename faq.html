@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Frequently asked questions about Toros Engineering products, shipping, powder coating, quality certifications, and warehouse storage solutions.">
+  <title>FAQ – Toros Engineering</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+<div id="topbar-placeholder"></div>
+<div id="navbar-placeholder"></div>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-now">FAQ</span>
+      </div>
+      <h1>Frequently Asked Questions</h1>
+      <p>Everything you need to know about our products, quality, shipping, and services — answered by our engineering team.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width:800px;">
+      <div class="faq-search-wrap">
+        <span class="faq-search-icon">🔍</span>
+        <input type="search" class="faq-search" id="faqSearch" placeholder="Search questions…" aria-label="Search FAQs">
+      </div>
+      <div class="faq-tabs" id="faq-tabs"></div>
+      <div id="faq-list"></div>
+    </div>
+  </section>
+
+  <section class="cta-strip">
+    <div class="container">
+      <h2>Didn't Find Your Answer?</h2>
+      <p>Our engineering team is happy to answer any specific questions about your warehouse project.</p>
+      <a href="contact.html" class="btn btn-white btn-lg">Ask a Question</a>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-placeholder"></div>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/nav-footer.js"></script>
+<script src="assets/js/data-bundle.js"></script>
+<script src="assets/js/data-loader.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    initFaqTabs();
+    renderFAQs();
+    document.getElementById('faqSearch')?.addEventListener('input', e => filterFAQsBySearch(e.target.value));
+  });
+</script>
+</body>
+</html>

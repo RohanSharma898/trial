@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Toros Engineering product detail — industrial warehouse storage solutions. ISO certified, Made in India, exported worldwide.">
+  <title>Product Detail – Toros Engineering</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+<div id="topbar-placeholder"></div>
+<div id="navbar-placeholder"></div>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="products.html">Products</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-now" id="breadcrumb-title">…</span>
+      </div>
+      <h1 id="detail-title" style="opacity:0;transition:opacity 0.3s ease;min-height:3.2rem;"></h1>
+      <p id="detail-category" style="color:rgba(255,255,255,0.6);font-size:0.85rem;margin-top:6px;"></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="prod-detail-layout">
+        <div>
+          <div class="prod-visual">
+            <span id="detail-icon">⚙️</span>
+          </div>
+          <div style="margin-top:40px;">
+            <h3 style="font-size:1.375rem;font-weight:700;color:#1A1A1A;margin-bottom:16px;">Product Overview</h3>
+            <div id="detail-description"></div>
+            <h3 style="font-size:1.375rem;font-weight:700;color:#1A1A1A;margin-bottom:16px;margin-top:32px;">Key Features</h3>
+            <ul class="feat-list" id="detail-features"></ul>
+          </div>
+        </div>
+        <div class="prod-sidebar">
+          <div class="prod-sidebar-card">
+            <h5>Specifications</h5>
+            <table class="spec-table" id="detail-specs"></table>
+          </div>
+          <div class="prod-sidebar-card">
+            <h5>Request a Quote</h5>
+            <p style="font-size:0.85rem;color:var(--grey-mid);margin-bottom:16px;">Tell us about your project — load capacity, dimensions, location.</p>
+            <a href="contact.html" style="display:block;width:100%;padding:14px;background:#C8272D;color:#fff;font-weight:700;text-transform:uppercase;text-align:center;font-size:0.85rem;letter-spacing:0.05em;border-radius:4px;text-decoration:none;border:none;">GET A FREE QUOTE</a>
+            <a href="download.html" style="display:block;width:100%;padding:14px;background:#fff;color:#1A1A1A;font-weight:700;text-transform:uppercase;text-align:center;font-size:0.85rem;letter-spacing:0.05em;border-radius:4px;text-decoration:none;border:1.5px solid #1A1A1A;margin-top:10px;">DOWNLOAD BROCHURE</a>
+          </div>
+          <div class="prod-sidebar-card">
+            <h5>Related Products</h5>
+            <div id="detail-related" style="display:flex;flex-direction:column;gap:10px;margin-top:8px;"></div>
+          </div>
+          <div class="prod-sidebar-card" style="background:#1A1A1A;border-color:#1A1A1A;border-radius:6px;">
+            <h5 style="color:#C8272D;border-bottom-color:rgba(255,255,255,0.1);">Need Help?</h5>
+            <p style="color:rgba(255,255,255,0.55);font-size:0.82rem;margin-bottom:14px;">Talk to our engineering team directly.</p>
+            <a href="tel:+919930309180" style="display:block;color:#fff;font-weight:700;font-size:0.9rem;margin-bottom:8px;text-decoration:none;">📞 +91 9930309180 / 9181</a>
+            <a href="mailto:sales@torosengineering.com" style="display:block;color:rgba(255,255,255,0.5);font-size:0.82rem;text-decoration:none;">✉ sales@torosengineering.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-strip">
+    <div class="container">
+      <h2>Interested in This Product?</h2>
+      <p>Our team will provide load calculations, layout drawings, and a detailed quotation — free of charge.</p>
+      <a href="contact.html" class="btn btn-white btn-lg">Request a Quote Now</a>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-placeholder"></div>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/nav-footer.js"></script>
+<script src="assets/js/data-bundle.js"></script>
+<script src="assets/js/data-loader.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => renderProductDetail());
+</script>
+</body>
+</html>

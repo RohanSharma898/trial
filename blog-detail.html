@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Toros Engineering blog post — warehouse storage insights, engineering guides, and industry expertise.">
+  <title>Blog Post – Toros Engineering</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+<div id="topbar-placeholder"></div>
+<div id="navbar-placeholder"></div>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="blogs.html">Blog</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-now" id="blog-breadcrumb">Article</span>
+      </div>
+      <div class="blog-meta-row">
+        <span class="blog-cat-tag" id="blog-category">Loading…</span>
+        <span class="blog-date" id="blog-date"></span>
+        <span class="blog-author" id="blog-author"></span>
+      </div>
+      <h1 id="blog-title">Loading…</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="blog-detail-layout">
+        <article>
+          <div class="blog-hero-img" id="blog-thumb">📰</div>
+          <div class="blog-body" id="blog-body"></div>
+          <div class="blog-share">
+            <h5>Share This Article</h5>
+            <div class="share-btns">
+              <a href="#" class="share-btn tw" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title));return false;">𝕏 Twitter</a>
+              <a href="#" class="share-btn li" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(location.href));return false;">in LinkedIn</a>
+              <a href="#" class="share-btn wa" onclick="window.open('https://wa.me/?text='+encodeURIComponent(document.title+' '+location.href));return false;">WhatsApp</a>
+            </div>
+          </div>
+        </article>
+        <aside>
+          <div class="blog-sidebar-widget">
+            <h5>About Toros Engineering</h5>
+            <p style="font-size:0.82rem;color:var(--grey-mid);line-height:1.65;">India's leading ISO-certified manufacturer of warehouse storage solutions. 30+ years, 3000+ containers exported worldwide.</p>
+            <a href="about.html" class="btn btn-outline-black btn-sm" style="margin-top:12px;">Learn More</a>
+          </div>
+          <div class="blog-sidebar-widget">
+            <h5>More Articles</h5>
+            <div id="related-posts"></div>
+          </div>
+          <div class="blog-sidebar-widget" style="background:var(--black);border-color:var(--border-dark);">
+            <h5 style="color:var(--red);">Get a Free Quote</h5>
+            <p style="color:rgba(255,255,255,0.5);font-size:0.82rem;margin-bottom:14px;">Ready to optimise your warehouse? Talk to our engineers.</p>
+            <a href="contact.html" class="btn btn-red btn-sm" style="width:100%;justify-content:center;">Contact Us →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-placeholder"></div>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/nav-footer.js"></script>
+<script src="assets/js/data-bundle.js"></script>
+<script src="assets/js/data-loader.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => renderBlogDetail());
+</script>
+</body>
+</html>

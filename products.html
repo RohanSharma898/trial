@@ -1,0 +1,440 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Toros Engineering product range — 27 industrial warehouse storage solutions including pallet racking, mezzanine floors, shelving, strut channels, ASRS, and powder coating. ISO certified, Made in India.">
+  <title>Products – Toros Engineering</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+<div id="topbar-placeholder"></div>
+<div id="navbar-placeholder"></div>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-now">Products</span>
+      </div>
+      <h1>Our Products</h1>
+      <p>27 precision-engineered warehouse storage solutions. Designed, fabricated, and powder-coated in-house at our 125,000 sq.ft. Mumbai plant.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="prod-search-wrap" style="max-width:420px;margin:0 auto 24px;position:relative;">
+        <input type="text" id="product-search" placeholder="Search products…" class="form-ctrl" style="padding-left:40px;" autocomplete="off">
+        <span style="position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--grey-mid);pointer-events:none;">🔍</span>
+      </div>
+      <p id="product-search-count" style="text-align:center;color:var(--grey-mid);font-size:0.85rem;margin-bottom:16px;display:none;"></p>
+      <div class="filter-bar" id="product-filters">
+    <button class="filter-btn active" data-filter="All" onclick="filterProducts(this,'All')">All</button>
+    <button class="filter-btn" data-filter="Automated Warehouse" onclick="filterProducts(this,'Automated Warehouse')">Automated Warehouse</button>
+    <button class="filter-btn" data-filter="Fasteners & Accessories" onclick="filterProducts(this,'Fasteners & Accessories')">Fasteners & Accessories</button>
+    <button class="filter-btn" data-filter="Floor Grating" onclick="filterProducts(this,'Floor Grating')">Floor Grating</button>
+    <button class="filter-btn" data-filter="Mezzanine" onclick="filterProducts(this,'Mezzanine')">Mezzanine</button>
+    <button class="filter-btn" data-filter="Pallet Racking" onclick="filterProducts(this,'Pallet Racking')">Pallet Racking</button>
+    <button class="filter-btn" data-filter="Powder Coating" onclick="filterProducts(this,'Powder Coating')">Powder Coating</button>
+    <button class="filter-btn" data-filter="Shelving" onclick="filterProducts(this,'Shelving')">Shelving</button>
+    <button class="filter-btn" data-filter="Support Systems" onclick="filterProducts(this,'Support Systems')">Support Systems</button>
+      </div>
+      <div class="prod-grid" id="products-grid">
+    <div class="p-card reveal stagger-1" data-category="Pallet Racking">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=600&q=75" alt="Heavy Duty Pallet Rack – Decking Panel" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🏗️</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Pallet Racking</div>
+        <div class="p-card-title">Heavy Duty Pallet Rack – Decking Panel</div>
+        <div class="p-card-desc">Maximize vertical space with industrial-grade pallet racks featuring integrated decking panels for full pallet and small item storage.</div>
+        <a href="product-hdp-decking-panel.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-2" data-category="Pallet Racking">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=600&q=75" alt="Heavy Duty Pallet Rack – Mezzanine Floor" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🏢</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Pallet Racking</div>
+        <div class="p-card-title">Heavy Duty Pallet Rack – Mezzanine Floor</div>
+        <div class="p-card-desc">Combine vertical pallet storage with an elevated mezzanine deck to double your usable warehouse floor space.</div>
+        <a href="product-hdp-mezzanine-floor.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-3" data-category="Pallet Racking">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=600&q=75" alt="Rack Supported Warehouse" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🏭</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Pallet Racking</div>
+        <div class="p-card-title">Rack Supported Warehouse</div>
+        <div class="p-card-desc">The ultimate space-efficiency solution where the racking structure itself forms the building frame, supporting roof and cladding.</div>
+        <a href="product-rack-warehouse.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-4" data-category="Mezzanine">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=75" alt="Mezzanine Floor – Sigma Series" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🔲</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Mezzanine</div>
+        <div class="p-card-title">Mezzanine Floor – Sigma Series</div>
+        <div class="p-card-desc">The Sigma Series mezzanine delivers exceptional span and load capacity using high-efficiency sigma-profile primary beams.</div>
+        <a href="product-mezzanine-sigma.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-5" data-category="Mezzanine">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=75" alt="Rack Supported Mezzanines" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🏗️</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Mezzanine</div>
+        <div class="p-card-title">Rack Supported Mezzanines</div>
+        <div class="p-card-desc">Multi-level storage systems where mezzanine floors span between pallet racking rows, maximising every cubic metre of warehouse space.</div>
+        <a href="product-rack-mezzanine.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-6" data-category="Floor Grating">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=75" alt="Floor Grating – C Channel" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">⬜</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Floor Grating</div>
+        <div class="p-card-title">Floor Grating – C Channel</div>
+        <div class="p-card-desc">Heavy-duty C-channel floor grating for industrial platforms, mezzanines, and catwalks requiring robust open-grid flooring.</div>
+        <a href="product-grating-c-channel.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-1" data-category="Floor Grating">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=75" alt="Floor Grating – Without Hole" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">▪️</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Floor Grating</div>
+        <div class="p-card-title">Floor Grating – Without Hole</div>
+        <div class="p-card-desc">Solid floor grating panels for areas requiring a sealed floor surface — ideal for cleanrooms, food processing, and hygienic environments.</div>
+        <a href="product-grating-no-hole.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-2" data-category="Shelving">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1565793979376-0e0b2fb1c98e?auto=format&fit=crop&w=600&q=75" alt="Slotted Angle Racks" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">📦</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Shelving</div>
+        <div class="p-card-title">Slotted Angle Racks</div>
+        <div class="p-card-desc">Versatile, easy-to-assemble slotted angle steel racks for light to medium-duty storage in warehouses, workshops, and retail.</div>
+        <a href="product-slotted-angle-racks.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-3" data-category="Shelving">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1565793979376-0e0b2fb1c98e?auto=format&fit=crop&w=600&q=75" alt="Long Span Shelve Racks" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🗄️</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Shelving</div>
+        <div class="p-card-title">Long Span Shelve Racks</div>
+        <div class="p-card-desc">Medium to heavy-duty shelving systems with long beam spans for cartons, tyres, and bulky items that cannot be palletised.</div>
+        <a href="product-long-span-racks.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-4" data-category="Shelving">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1565793979376-0e0b2fb1c98e?auto=format&fit=crop&w=600&q=75" alt="Multi-Tier Long Span Shelving System" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🏛️</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Shelving</div>
+        <div class="p-card-title">Multi-Tier Long Span Shelving System</div>
+        <div class="p-card-desc">Three, four, or five-level shelving systems that maximise use of building height for manual picking operations.</div>
+        <a href="product-multi-tier-system.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-5" data-category="Shelving">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1565793979376-0e0b2fb1c98e?auto=format&fit=crop&w=600&q=75" alt="Multi-Tier Long Span Shelve Racks" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">📚</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Shelving</div>
+        <div class="p-card-title">Multi-Tier Long Span Shelve Racks</div>
+        <div class="p-card-desc">Freestanding multi-tier rack systems for high-bay storage without the need for a separate structural walkway framework.</div>
+        <a href="product-multi-tier-racks.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-6" data-category="Automated Warehouse">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=600&q=75" alt="ASRS – Automated Storage & Retrieval System" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🤖</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Automated Warehouse</div>
+        <div class="p-card-title">ASRS – Automated Storage & Retrieval System</div>
+        <div class="p-card-desc">Fully automated pallet storage and retrieval using high-bay stacker cranes integrated with your warehouse management system.</div>
+        <a href="product-asrs-pallets.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-1" data-category="Powder Coating">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=600&q=75" alt="12 Meter Powder Coating Plant" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🏭</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Powder Coating</div>
+        <div class="p-card-title">12 Meter Powder Coating Plant</div>
+        <div class="p-card-desc">Toros Engineering operates an in-house 12-meter powder coating facility capable of finishing large structural components in a single pass.</div>
+        <a href="product-coating-12m-plant.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-2" data-category="Powder Coating">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=600&q=75" alt="Pure Epoxy Powder Coating" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🎨</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Powder Coating</div>
+        <div class="p-card-title">Pure Epoxy Powder Coating</div>
+        <div class="p-card-desc">Maximum chemical and mechanical resistance for industrial environments — the toughest powder coating finish we offer.</div>
+        <a href="product-coating-pure-epoxy.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-3" data-category="Powder Coating">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=600&q=75" alt="Pure Polyester Powder Coating" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">☀️</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Powder Coating</div>
+        <div class="p-card-title">Pure Polyester Powder Coating</div>
+        <div class="p-card-desc">Superior UV and weather resistance for outdoor or sun-exposed steel structures and racking systems.</div>
+        <a href="product-coating-pure-polyester.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-4" data-category="Powder Coating">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=600&q=75" alt="Epoxy Powder Coating" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🔵</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Powder Coating</div>
+        <div class="p-card-title">Epoxy Powder Coating</div>
+        <div class="p-card-desc">Cost-effective epoxy-polyester hybrid coating — the ideal general-purpose finish for indoor industrial racking and shelving.</div>
+        <a href="product-coating-epoxy.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-5" data-category="Support Systems">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=75" alt="Strut Channel" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">➖</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Support Systems</div>
+        <div class="p-card-title">Strut Channel</div>
+        <div class="p-card-desc">The universal building services support channel — versatile, slotted steel framing for pipes, cables, ducts, and mechanical/electrical services.</div>
+        <a href="product-strut-channel.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-6" data-category="Support Systems">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=75" alt="Industrial Pipe Support Channel" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🔧</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Support Systems</div>
+        <div class="p-card-title">Industrial Pipe Support Channel</div>
+        <div class="p-card-desc">Engineered strut channel systems for supporting process piping in industrial plants, refineries, and manufacturing facilities.</div>
+        <a href="product-pipe-support-channel.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-1" data-category="Support Systems">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=75" alt="Data Centre Support Channel" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🖥️</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Support Systems</div>
+        <div class="p-card-title">Data Centre Support Channel</div>
+        <div class="p-card-desc">High-density, precision cable management strut channel systems for data centres, server rooms, and telecommunications facilities.</div>
+        <a href="product-data-centre-channel.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-2" data-category="Support Systems">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=75" alt="Fire Fighting Support Channel" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🔴</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Support Systems</div>
+        <div class="p-card-title">Fire Fighting Support Channel</div>
+        <div class="p-card-desc">FM and NFPA-compliant strut channel and hangers for sprinkler systems, dry risers, and fire suppression pipework.</div>
+        <a href="product-fire-fighting-channel.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-3" data-category="Support Systems">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=75" alt="Cable Tray Support Channel" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🔌</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Support Systems</div>
+        <div class="p-card-title">Cable Tray Support Channel</div>
+        <div class="p-card-desc">Strut channel support systems for electrical cable trays, ladder racks, and cable management systems in commercial and industrial buildings.</div>
+        <a href="product-cable-tray-channel.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-4" data-category="Support Systems">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=75" alt="Electrical Support Channel" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">⚡</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Support Systems</div>
+        <div class="p-card-title">Electrical Support Channel</div>
+        <div class="p-card-desc">Strut channel framing for mounting electrical panels, switchgear, conduits, and distribution boards in industrial and commercial installations.</div>
+        <a href="product-electrical-channel.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-5" data-category="Support Systems">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=75" alt="HVAC Piping & Ducting Channel" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">❄️</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Support Systems</div>
+        <div class="p-card-title">HVAC Piping & Ducting Channel</div>
+        <div class="p-card-desc">Strut channel support systems for HVAC ductwork, chilled water pipework, AHU mounting, and mechanical services installation.</div>
+        <a href="product-hvac-channel.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-6" data-category="Support Systems">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=75" alt="Access Flooring Stringer Channel" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🏢</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Support Systems</div>
+        <div class="p-card-title">Access Flooring Stringer Channel</div>
+        <div class="p-card-desc">Precision stringer channels for raised access floor systems in data centres, offices, and control rooms.</div>
+        <a href="product-access-floor-channel.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-1" data-category="Support Systems">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=75" alt="Solar Rooftop Structural Channel" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">☀️</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Support Systems</div>
+        <div class="p-card-title">Solar Rooftop Structural Channel</div>
+        <div class="p-card-desc">Engineered strut channel mounting systems for rooftop photovoltaic panel installation on flat and pitched roofs.</div>
+        <a href="product-solar-channel.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-2" data-category="Fasteners & Accessories">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=75" alt="Strut Support Flat Plate Accessories" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🔩</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Fasteners & Accessories</div>
+        <div class="p-card-title">Strut Support Flat Plate Accessories</div>
+        <div class="p-card-desc">Connection plates, gussets, and flat plate fittings for joining strut channels in complex structural configurations.</div>
+        <a href="product-flat-plate-accessories.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+    <div class="p-card reveal stagger-3" data-category="Fasteners & Accessories">
+      <div class="p-card-img">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=75" alt="Spring Nuts" loading="lazy">
+        <div class="p-card-img-overlay"><span class="p-card-icon">🔩</span></div>
+      </div>
+      <div class="p-card-body">
+        <div class="p-card-cat">Fasteners & Accessories</div>
+        <div class="p-card-title">Spring Nuts</div>
+        <div class="p-card-desc">The essential fastener for strut channel systems — spring-loaded nuts that insert into the channel slot and lock under torque.</div>
+        <a href="product-spring-nuts.html" class="p-card-link">View Details &#x2192;</a>
+      </div>
+    </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-strip">
+    <div class="container">
+      <h2>Need a Custom Storage Solution?</h2>
+      <p>Our engineers will design a solution tailored to your exact space, load capacity, and budget requirements.</p>
+      <a href="contact.html" class="btn btn-white btn-lg">Request a Custom Quote</a>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-placeholder"></div>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/nav-footer.js"></script>
+<script src="assets/js/data-bundle.js"></script>
+<script src="assets/js/data-loader.js"></script>
+<script>
+  let activeCategory = 'All';
+
+  function filterProducts(btn, category) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activeCategory = category;
+    applyProductFilters();
+  }
+
+  function applyProductFilters() {
+    const query = (document.getElementById('product-search')?.value || '').trim().toLowerCase();
+    let visibleCount = 0;
+    document.querySelectorAll('.p-card').forEach(card => {
+      const matchesCategory = activeCategory === 'All' || card.dataset.category === activeCategory;
+      const title = card.querySelector('.p-card-title')?.textContent.toLowerCase() || '';
+      const desc = card.querySelector('.p-card-desc')?.textContent.toLowerCase() || '';
+      const matchesSearch = !query || title.includes(query) || desc.includes(query);
+      const show = matchesCategory && matchesSearch;
+      card.style.display = show ? '' : 'none';
+      if (show) visibleCount++;
+    });
+    const countEl = document.getElementById('product-search-count');
+    if (countEl) {
+      if (query) {
+        countEl.style.display = 'block';
+        countEl.textContent = `${visibleCount} product${visibleCount === 1 ? '' : 's'} matching "${query}"`;
+      } else {
+        countEl.style.display = 'none';
+      }
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    initReveal && initReveal();
+    const searchInput = document.getElementById('product-search');
+    searchInput?.addEventListener('input', applyProductFilters);
+
+    const presetQuery = new URLSearchParams(window.location.search).get('search');
+    if (presetQuery && searchInput) {
+      searchInput.value = presetQuery;
+      applyProductFilters();
+    }
+  });
+</script>
+</body>
+</html>

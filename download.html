@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Download technical catalogues, drawings, and specifications for Toros Engineering warehouse storage solutions. PDF brochures, DWG files, and datasheets.">
+  <title>Downloads – Toros Engineering</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+<div id="topbar-placeholder"></div>
+<div id="navbar-placeholder"></div>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-now">Downloads</span>
+      </div>
+      <h1>Downloads</h1>
+      <p>Technical catalogues, DWG drawings, and product datasheets — available for registered users.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- Gate -->
+      <div class="dl-gate" id="dl-gate">
+        <div style="font-size:36px;margin-bottom:16px;">🔒</div>
+        <h3 style="color:var(--white);margin-bottom:8px;">Access Technical Resources</h3>
+        <p>Enter your email to unlock all product catalogues, DWG files, and technical datasheets.</p>
+        <form id="downloadGateForm" style="margin-top:20px;" novalidate>
+          <div class="form-group">
+            <input type="email" id="gate-email" name="email" class="form-ctrl form-ctrl-dark" placeholder="your@email.com" required>
+          </div>
+          <button type="submit" class="btn btn-red" style="width:100%;justify-content:center;">Unlock Downloads →</button>
+        </form>
+      </div>
+
+      <!-- Downloads (hidden until unlocked) -->
+      <div id="dl-content" style="display:none;">
+        <div class="sec-head center">
+          <span class="eyebrow">Technical Library</span>
+          <span class="red-line center"></span>
+          <h2>Product Downloads</h2>
+          <p class="sec-sub sec-sub-center">Download our latest catalogues, drawings, and specifications.</p>
+        </div>
+        <div class="dl-grid" id="downloads-grid"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta-strip">
+    <div class="container">
+      <h2>Need Custom Technical Documents?</h2>
+      <p>Contact our team for project-specific load calculations, layout drawings, or installation guides.</p>
+      <a href="contact.html" class="btn btn-white btn-lg">Request Custom Docs</a>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-placeholder"></div>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/nav-footer.js"></script>
+<script src="assets/js/data-bundle.js"></script>
+<script src="assets/js/data-loader.js"></script>
+<script src="assets/js/contact-form.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    initDownloadGate();
+    if (sessionStorage.getItem('toros_downloads_unlocked')) {
+      document.getElementById('dl-gate').style.display = 'none';
+      document.getElementById('dl-content').style.display = 'block';
+      renderDownloads('downloads-grid');
+    }
+    document.getElementById('downloadGateForm')?.addEventListener('submit', async e => {
+      e.preventDefault();
+      const form = e.target;
+      const email = document.getElementById('gate-email').value.trim();
+      if (!/\S+@\S+\.\S+/.test(email)) return;
+      const btn = form.querySelector('[type="submit"]');
+      btn.disabled = true; btn.textContent = 'Unlocking…';
+      submitToBackend(form, 'Download Gate — Email Captured (Toros Engineering Website)');
+      sessionStorage.setItem('toros_downloads_unlocked', '1');
+      document.getElementById('dl-gate').style.display = 'none';
+      document.getElementById('dl-content').style.display = 'block';
+      renderDownloads('downloads-grid');
+    });
+  });
+</script>
+</body>
+</html>
